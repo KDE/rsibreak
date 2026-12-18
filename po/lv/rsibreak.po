@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: rsibreak\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2026-12-09 11:27+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -31,7 +31,7 @@ msgstr "Atlikt pārtraukumu"
 #: src/breakcontrol.cpp:49 src/rsirelaxpopup.cpp:58
 #, kde-format
 msgid "Lock Screen"
-msgstr "Bloķēt ekrānu"
+msgstr "Slēgt ekrānu"
 
 #: src/main.cpp:32
 #, kde-format
@@ -225,7 +225,7 @@ msgstr "Atlikt šo pārtraukumu"
 #: src/rsirelaxpopup.cpp:60
 #, kde-format
 msgid "Lock the session"
-msgstr "Bloķēt sesiju"
+msgstr "Slēgt sesiju"
 
 #: src/rsirelaxpopup.cpp:94
 #, kde-format
