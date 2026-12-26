@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: rsibreak\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -361,7 +361,7 @@ msgid ""
 "your work pace."
 msgstr ""
 "Aktivitāte procentos, ņemot vērā aktivitātes posmus pret kopējo laiku, cik "
-"ilgi RSIBreak ir darbojies. Krāsa norāda Jūsu aktivitātes līmeni. Ja krāsa "
+"ilgi RSIBreak ir darbojies. Krāsa norāda jūsu aktivitātes līmeni. Ja krāsa "
 "ir tuvu pilnīgi sarkanai, ieteicams samazināt darba tempu."
 
 #: src/rsistats.cpp:326
@@ -456,7 +456,7 @@ msgid ""
 "the level of your activity. When the color is close to full red it is "
 "recommended you lower your work pace."
 msgstr ""
-"Aktivitāte procentos pēdējās minūtes laikā. Krāsa norāda Jūsu aktivitātes "
+"Aktivitāte procentos pēdējās minūtes laikā. Krāsa norāda jūsu aktivitātes "
 "līmeni. Ja krāsa ir tuvu pilnīgi sarkanai, ieteicams samazināt darba tempu."
 
 #: src/rsistats.cpp:379
@@ -466,7 +466,7 @@ msgid ""
 "the level of your activity. When the color is close to full red it is "
 "recommended you lower your work pace."
 msgstr ""
-"Aktivitāte procentos pēdējās stundas laikā. Krāsa norāda Jūsu aktivitātes "
+"Aktivitāte procentos pēdējās stundas laikā. Krāsa norāda jūsu aktivitātes "
 "līmeni. Ja krāsa ir tuvu pilnīgi sarkanai, ieteicams samazināt darba tempu."
 
 #: src/rsistats.cpp:384
@@ -476,7 +476,7 @@ msgid ""
 "indicates the level of your activity. When the color is close to full red it "
 "is recommended you lower your work pace."
 msgstr ""
-"Aktivitāte procentos pēdējo 6 stundu laikā. Krāsa norāda Jūsu aktivitātes "
+"Aktivitāte procentos pēdējo 6 stundu laikā. Krāsa norāda jūsu aktivitātes "
 "līmeni. Ja krāsa ir tuvu pilnīgi sarkanai, ieteicams samazināt darba tempu."
 
 #: src/rsistatwidget.cpp:25
@@ -521,7 +521,7 @@ msgid ""
 "<p>Welcome to RSIBreak</p>\n"
 "<p>In your tray you can now see RSIBreak.</p>\n"
 msgstr ""
-"<p>Laipni lūgti RSIBreak!</p>\n"
+"<p>Laipni lūdzam RSIBreak!</p>\n"
 "<p>Tagad RSIBreak ir redzams sistēmas teknē.</p>\n"
 
 #: src/rsiwidget.cpp:80
@@ -541,7 +541,7 @@ msgstr ""
 #: src/rsiwidget.cpp:84
 #, kde-format
 msgid "Welcome"
-msgstr "Laipni lūgti!"
+msgstr "Laipni lūdzam!"
 
 #: src/setup.cpp:40
 #, kde-format
